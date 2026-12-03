@@ -1,0 +1,5 @@
+{
+  "input_dim": 377,
+  "hidden_layers": [512, 256, 128],
+  "dropout_rates": [0.3, 0.3, 0.2]
+}

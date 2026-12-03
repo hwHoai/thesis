@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IB1yi1a2FaZWMeujzYHV">
+    <mxGraphModel dx="844" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="82_7SryZrDTF18OEzYhL-25" edge="1" parent="1" source="82_7SryZrDTF18OEzYhL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="82_7SryZrDTF18OEzYhL-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Patient Symptoms" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-26" edge="1" parent="1" source="82_7SryZrDTF18OEzYhL-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="82_7SryZrDTF18OEzYhL-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="377-Dimensional Binary Symptom Vector" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-27" edge="1" parent="1" source="82_7SryZrDTF18OEzYhL-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="82_7SryZrDTF18OEzYhL-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ANN&lt;div&gt;377 Symptoms -&amp;gt; 577 Diseases Probabilities&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-28" edge="1" parent="1" source="82_7SryZrDTF18OEzYhL-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="82_7SryZrDTF18OEzYhL-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Disease -&amp;gt; Department Mapping" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-29" edge="1" parent="1" source="82_7SryZrDTF18OEzYhL-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="82_7SryZrDTF18OEzYhL-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Aggregate by Department" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="82_7SryZrDTF18OEzYhL-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="26 Department Probabilities" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="660" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

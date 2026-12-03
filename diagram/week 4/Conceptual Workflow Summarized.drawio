@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IB1yi1a2FaZWMeujzYHV">
+    <mxGraphModel dx="681" dy="617" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-4" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xn_UIOwTvc_b2gruRuyT-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Patient" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-7" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xn_UIOwTvc_b2gruRuyT-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Symptom Extraction and Encoding" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ask disease" vertex="1">
+          <mxGeometry height="30" width="80" x="270" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-9" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xn_UIOwTvc_b2gruRuyT-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ANN Disease Candidate Retrieval" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-11" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xn_UIOwTvc_b2gruRuyT-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-15" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xn_UIOwTvc_b2gruRuyT-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Confidence Evaluation" vertex="1">
+          <mxGeometry height="90" width="113" x="623.5" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-13" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="xn_UIOwTvc_b2gruRuyT-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Follow-up Question" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Insufficient" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-18" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xn_UIOwTvc_b2gruRuyT-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Context Curation and Safety Instructions" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sufficient" vertex="1">
+          <mxGeometry height="30" width="60" x="680" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-20" edge="1" parent="1" source="xn_UIOwTvc_b2gruRuyT-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xn_UIOwTvc_b2gruRuyT-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="LLM Response Generation" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="570" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

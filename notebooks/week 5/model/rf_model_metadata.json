@@ -1,0 +1,26 @@
+{
+  "model_type": "RandomForestClassifier",
+  "feature_names": [
+    "normalized_entropy",
+    "top1_confidence",
+    "candidate_count",
+    "prediction_consistency",
+    "known_symptom_count",
+    "medical_history_available",
+    "red_flag_detected",
+    "red_flag_unresolved",
+    "interaction_limit_reached",
+    "pending_information_count",
+    "unknown_symptom_count",
+    "context_information_available"
+  ],
+  "classes": [
+    "ASK_QUESTION",
+    "FALLBACK",
+    "RECOMMEND",
+    "URGENT_CARE"
+  ],
+  "n_estimators": 200,
+  "max_depth": 8,
+  "random_state": 42
+}

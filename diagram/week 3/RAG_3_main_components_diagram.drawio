@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IB1yi1a2FaZWMeujzYHV">
+    <mxGraphModel dx="778" dy="510" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-5" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uQABelmRP9Nx2aAeBq4_-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="510" />
+              <mxPoint x="240" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-6" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="uQABelmRP9Nx2aAeBq4_-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-7" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="uQABelmRP9Nx2aAeBq4_-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="510" />
+              <mxPoint x="610" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="RAG" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-11" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="uQABelmRP9Nx2aAeBq4_-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Retrieval" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-13" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="uQABelmRP9Nx2aAeBq4_-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Augmented Process" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-14" edge="1" parent="1" source="uQABelmRP9Nx2aAeBq4_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="uQABelmRP9Nx2aAeBq4_-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Generation" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Evaluation" vertex="1">
+          <mxGeometry height="30" width="60" x="210" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Evaluation" vertex="1">
+          <mxGeometry height="30" width="60" x="390" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="uQABelmRP9Nx2aAeBq4_-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Evaluation" vertex="1">
+          <mxGeometry height="30" width="60" x="580" y="670" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
